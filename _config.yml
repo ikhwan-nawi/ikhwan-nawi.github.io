@@ -1,0 +1,7 @@
+title: "Dr. Ikhwan Naim Md Nawi"
+description: "Nonlinear photonics modeling and simulation: optical soliton microcombs, microring resonators, modulators, filters and switches."
+url: "https://ikhwan-nawi.github.io"
+baseurl: ""
+lang: en
+exclude:
+  - README.md

@@ -1,0 +1,31 @@
+- title: "Home"
+  url: /
+- title: "About Me & CV"
+  url: /about-me-cv/
+- title: "Research & Resources"
+  url: /research-resources/
+- title: "Publication & Academic Writing"
+  url: /publication-academic-writing/
+- title: "Expertise & Consultancy"
+  url: /expertise-consultancy/
+- title: "Teaching & Learning"
+  url: /teaching-learning/
+- title: "Supervision"
+  url: /supervision/
+- title: "Group & Collaboration"
+  url: /group-collaboration/
+- title: "Product Innovation & IP"
+  url: /product-innovation-ip/
+- title: "Award & Recognition"
+  url: /award-recognition/
+- title: "Leadership & Management"
+  url: /leadership-management/
+- title: "Professional & Work Activities"
+  url: /professional-work-activities/
+- title: "Personal Activities"
+  url: /personal-activities/
+- title: "News & Announcement"
+  url: /news-announcement/
+  children:
+    - title: "Master (Physics) student position opportunity"
+      url: /news-announcement/master-physics-student-position/
